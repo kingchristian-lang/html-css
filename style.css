@@ -1,0 +1,85 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.nav{
+    background-color: rgb(246, 87, 87);
+    color: white;
+    padding: 1%;
+    font-weight: bold;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.body{
+    margin-left: 35%;
+    margin-top: 3%;
+    box-shadow: 1px 2px 2px 2px rgb(184, 182, 182);
+    width: 26%;
+    padding: 2%;
+    border-radius: 5px;
+    height: 40%;
+}
+.inputs{
+    width: 90%;
+    border: solid 1px rgba(102, 100, 100, 0.617);
+    margin: 2%;
+    padding: 0;
+    margin-bottom: 2%;
+}
+#remember-me{
+    size: 30px;
+    margin-right: 10px;
+}
+b{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.submit{
+    padding: 2%;
+    width: 100%;
+    border: none;
+    background-color: rgb(56, 156, 238);
+    color: white;
+    font-weight: bold;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+h1{
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+footer{
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgb(56, 156, 238);
+    padding: 1%;
+    color: white;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.right-icon{
+    position: relative;
+    right: 14px;
+    top: 50%;
+    color: rgb(56, 156, 238);
+    cursor: pointer;
+    transform: scaleZ(-50px);
+}
+.password{
+    border: none;
+    margin-top: 0.2%;
+    top: 50%;
+    padding: 1%;
+    height: 100%;
+    width: 80%;
+    position: relative;
+    margin-top: 18px auto;
+    outline: none;
+}
+#first{
+    margin-bottom: 5%;
+}
+.left-icon{
+    color: rgb(56, 156, 238);
+    margin-left: 5px;
+}
